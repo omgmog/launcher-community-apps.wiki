@@ -4,7 +4,7 @@
 
 ## Games
 
-* Cave Story (NX Engine)
-* Hydra Castle Labyrinth
-* Metal Slug (Mini Slug)
+* [Cave Story (NX Engine)](../Cave-Story-(NX-Engine))
+* [Hydra Castle Labyrinth](../Hydra-Castle-Labyrinth)
+* [Metal Slug (Mini Slug)](../Metal-Slug-(Mini-Slug))
 
