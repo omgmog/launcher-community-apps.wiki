@@ -1,0 +1,1 @@
+Take a look at the other pages for app-specific install instructions
