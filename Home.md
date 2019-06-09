@@ -6,4 +6,8 @@
 
 [Community App Guidelines](https://github.com/omgmog/launcher-community-apps/wiki/Community-Apps-Guidelines)
 
+#### A list op Apps/Games for Pocketchip 
+
+[Community Apps for the Pocket CHIP Launcher](https://github.com/omgmog/launcher-community-apps/wiki/Community-Apps-for-the-Pocket-CHIP-Launcher)
+
 
