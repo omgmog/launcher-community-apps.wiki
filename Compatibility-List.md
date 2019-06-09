@@ -13,7 +13,7 @@
 
 
 
-| Name     | Category | Small description           | :exclamation: | ⚠ | :tada: | :unicorn: |
+| Name     | Category | Small description           | :exclamation: | ⚠ |  🎉   |    🦄    |
 |----------|----------|-----------------------------|---------------|---|--------|-----------|
 |          |          |                             |               |   |        |           |
 | Sunvox   | Tools    | Small tool for making Music |               |   |  :x:   |           |
