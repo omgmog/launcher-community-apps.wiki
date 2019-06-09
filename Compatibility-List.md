@@ -3,9 +3,9 @@
 
 ⚠ = Does work but not suitable for Pocketchip
 
-:tada: = Works good 
+🎉 = Works good 
 
-:unicorn: Best Compatibility "Made for Pocketchip™"
+🦄 Best Compatibility "Made for Pocketchip™"
 
 
 
