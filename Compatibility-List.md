@@ -16,5 +16,5 @@
 | Name     | Category | Small description           | :exclamation: | ⚠ |  🎉   |    🦄    |
 |----------|----------|-----------------------------|---------------|---|--------|-----------|
 |          |          |                             |               |   |        |           |
-| Sunvox   | Tools    | Small tool for making Music |               |   |  :x:   |           |
-| Terminal | Tools    |                             |               |   |        |    :x:    |
+| Sunvox   | Tools    | Small tool for making Music |               |   |  ✔️    |           |
+| Terminal | Tools    |                             |               |   |        |    ✔️     |
