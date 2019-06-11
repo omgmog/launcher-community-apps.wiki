@@ -5,9 +5,6 @@ PrBoom+ is a version of FreeDoom, a project aiming to create open content for th
 
 ## Install
 ```
-# Install dependencies
-sudo apt-get install libsdl1.2-dev libsdl-mixer1.2-dev libsdl-net1.2-dev
-
 # Install PrBoom+
 sudo apt-get install prboom
 
