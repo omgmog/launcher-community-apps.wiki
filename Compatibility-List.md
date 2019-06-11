@@ -19,3 +19,4 @@
 | Sunvox   | Tools    | Small tool for making Music |               |   |  ✔️    |           |
 | Terminal | Tools    |                             |               |   |        |    ✔️     |
 | PICO-8   | Tools    | Fantasy Console for making tiny games with a version tailored just for PocketCHIP |               |   |        |    ✔️     |
+| PrBoom | Games    | A distribution of FreeDoom for playing the original Doom! ||| ✔️ ||
