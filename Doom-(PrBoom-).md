@@ -32,6 +32,6 @@ key_weapon8               0x69
 key_weapon9               0x6f
 
 ```
-![PocketCHIP with control layout overlay](https://drive.google.com/file/d/1H3oUBVVWfiKIcTg8lLjhbxs8TnZ9paEY/uc?usp=sharing)
+![PocketCHIP with control layout overlay](https://ibb.co/k3gGVW9)
 
 After you've finished, you can run by typing in `freedoom1` or `freedoom2`. Typing in `prboom` will work if the other two don't.
