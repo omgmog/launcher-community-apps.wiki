@@ -8,6 +8,7 @@ PrBoom+ is a version of FreeDoom, a project aiming to create open content for th
 # Install PrBoom+
 sudo apt-get install prboom
 
+
 # Edit Key Configuration
 sudo nano /home/chip/.prboom-plus/prboom-plus.cfg
 
@@ -34,9 +35,16 @@ key_weapon9               0x6f
 ```
 ![PocketCHIP with control layout overlay](https://github.com/Thore-Krug/Picture-Repo-for-Launcher-wiki/blob/master/chip.png?raw=true)
 
-After you've finished, you can run it by typing in `freedoom1` or `freedoom2`. Typing in `prboom` will work if the other two don't.
+After you've finished, you can run it by typing in `prboom`. 
 
-## Adding to the home screen...
-```
-DO IT HERE @a13
-```
+## Adding to the home screen
+
+
+
+
+
+Download the Doom Icon from ```https://raw.githubusercontent.com/omgmog/launcher-community-apps/master/icons/Doom.png ``` copy the Icon into  ```/chip/apps/Menu/icons/ ``` on your Pocketchip 
+
+
+Download the Doom Shell Script. from ```https://github.com/omgmog/launcher-community-apps/blob/master/05_Doom.sh ``` copy it into ```/chip/apps/Menu/ ``` on your Pocketchip 
+
