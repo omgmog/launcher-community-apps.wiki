@@ -1,4 +1,4 @@
-PrBoom+ is a version of FreeDoom which is a project aiming to create open content for the free and open source software Doom engine. The project distributes three IWAD files: the two single-player campaigns named Freedoom: Phase 1 and Freedoom: Phase 2, and FreeDM, which contains a collection of deathmatch levels. PrBoom+ includes Freedoom: Phase 1 and Freedoom: Phase 2. 
+PrBoom+ is a version of FreeDoom, a project aiming to create open content for the free and open source software Doom engine.
 
 ![](https://media.discordapp.net/attachments/585956055503208611/588079959684153396/2019-06-11-195857_480x272_scrot.png?width=400&height=227)
 ![](https://media.discordapp.net/attachments/585956055503208611/588079964214001675/2019-06-11-195915_480x272_scrot.png?width=400&height=227)
