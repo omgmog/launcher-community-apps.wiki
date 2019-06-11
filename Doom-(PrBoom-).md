@@ -34,4 +34,4 @@ key_weapon9               0x6f
 ```
 ![PocketCHIP with control layout overlay](https://media.discordapp.net/attachments/588132887409328130/588133515737169930/chip.png?width=401&height=226)
 
-After you've finished, you can run by typing in `freedoom1` or `freedoom2`. Typing in `prboom` will work if the other two don't.
+After you've finished, you can run it by typing in `freedoom1` or `freedoom2`. Typing in `prboom` will work if the other two don't.
