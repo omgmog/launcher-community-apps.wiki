@@ -1,11 +1,11 @@
 
 :exclamation: = Doesnt Work 
 
-⚠ = Does work but not suitable for Pocketchip
+⚠ = Does work but not suitable for PocketCHIP
 
 🎉 = Works good 
 
-🦄 Best Compatibility "Made for Pocketchip™"
+🦄 Best Compatibility "Made for PocketCHIP™"
 
 
 
