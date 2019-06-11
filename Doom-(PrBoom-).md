@@ -36,4 +36,4 @@ key_weapon9               0x6f
 
 ```
 
-After you've finished, you can run by typing in `freedoom1` or `freedoom2`. Typing in `prboom` also works.
+After you've finished, you can run by typing in `freedoom1` or `freedoom2`. Typing in `prboom` also opens freedoom2.
