@@ -35,3 +35,8 @@ key_weapon9               0x6f
 ![PocketCHIP with control layout overlay](https://github.com/Thore-Krug/Picture-Repo-for-Launcher-wiki/blob/master/chip.png?raw=true)
 
 After you've finished, you can run it by typing in `freedoom1` or `freedoom2`. Typing in `prboom` will work if the other two don't.
+
+## Adding to the home screen...
+```
+DO IT HERE @a13
+```
