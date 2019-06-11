@@ -15,7 +15,6 @@
 
 | Name     | Category | Small description           | :exclamation: | ⚠ |  🎉   |    🦄    |
 |----------|----------|-----------------------------|---------------|---|--------|-----------|
-|          |          |                             |               |   |        |           |
 | Sunvox   | Tools    | Small tool for making Music |               |   |  ✔️    |           |
 | Terminal | Tools    | The Linux terminal! 😄      |               |   |        |    ✔️     |
 | PICO-8   | Tools    | Fantasy Console for making tiny games with a version tailored just for PocketCHIP |||| ✔️ |
