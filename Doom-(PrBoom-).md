@@ -1,4 +1,4 @@
-PrBoom+ is a version of FreeDoom, a project aiming to create open content for the free and open source software Doom engine.
+PrBoom+ is a version of FreeDoom, a project aiming to create open content for the free and open source software Doom engine... and also allow you to play the original Doom for free...
 
 ![](https://media.discordapp.net/attachments/585956055503208611/588079959684153396/2019-06-11-195857_480x272_scrot.png?width=400&height=227)
 ![](https://media.discordapp.net/attachments/585956055503208611/588079964214001675/2019-06-11-195915_480x272_scrot.png?width=400&height=227)
@@ -32,5 +32,6 @@ key_weapon8               0x69
 key_weapon9               0x6f
 
 ```
+![PocketCHIP with control layout overlay](https://drive.google.com/file/d/1H3oUBVVWfiKIcTg8lLjhbxs8TnZ9paEY/view?usp=sharing)
 
 After you've finished, you can run by typing in `freedoom1` or `freedoom2`. Typing in `prboom` will work if the other two don't.
