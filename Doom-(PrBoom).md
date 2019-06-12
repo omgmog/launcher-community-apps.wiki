@@ -6,7 +6,10 @@ PrBoom+ is a version of FreeDoom, a project aiming to create open content for th
 ## Install
 ```
 # Install PrBoom+
-sudo apt-get install prboom doom-wad-shareware
+sudo apt install prboom doom-wad-shareware
+
+# Optionally, install freedoom for freedoom1 and freedoom2 binaries and content
+sudo apt install freedoom
 ```
 
 ## Key Configuration
