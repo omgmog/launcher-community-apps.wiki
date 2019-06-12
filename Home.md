@@ -1,6 +1,8 @@
 # Welcome to the PocketCHIP Launcher Community Apps wiki!
 
-![Pocketchip Artwork by Timtam](images/Pocket-Chip-By-TimTam.gif)
+![Pocketchip Artwork by Timtam](images/Pocket-Chip-By-TimTam.png)
+
+In the [launcher-community-apps](https://github.com/omgmog/launcher-community-apps) repository you will find shortcuts and icons for your [launcher](https://github.com/omgmog/launcher). In this wiki you will find install guides and compatibility ratings for games.
 
 ## Want to see an app on PocketCHIP?
 
