@@ -3,8 +3,8 @@ An open-source, SDL based, game engine to replicate old style NES games, mostly 
 - http://rockbot.upperland.net
 - https://github.com/protoman/rockbot
 
-![](https://cdn.discordapp.com/attachments/585956055503208611/587033268944371732/2019-06-08-223851_480x272_scrot.png)
-![](https://cdn.discordapp.com/attachments/585956055503208611/587033271754424340/2019-06-08-223952_480x272_scrot.png)
+![](images/Games/2019-06-08-223851_480x272_scrot.png)
+![](images/Games/2019-06-08-223952_480x272_scrot.png)
 
 ## Install
 

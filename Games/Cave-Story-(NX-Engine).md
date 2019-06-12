@@ -2,8 +2,8 @@ Cave Story uses the NX Engine and runs at 320x240 (centered on the screen)
 
 Install instructions based on [these instructions](https://chi.brachypelma.org/post/165145842880/how-to-install-cave-story-on-your-pocketchip)
 
-![](https://cdn.discordapp.com/attachments/585956055503208611/586638087526940682/2019-06-07-202851_480x272_scrot.png)
-![](https://cdn.discordapp.com/attachments/585956055503208611/586639543885758464/2019-06-07-203522_480x272_scrot.png)
+![](images/Games/2019-06-07-202851_480x272_scrot.png)
+![](images/Games/2019-06-07-203522_480x272_scrot.png)
 
 ## Install
 ```

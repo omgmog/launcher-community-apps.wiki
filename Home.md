@@ -1,16 +1,16 @@
-# Welcome to the launcher-community-apps wiki!
+# Welcome to the PocketCHIP Launcher Community Apps wiki!
 
-![Pocketchip Artwork by Timtam](https://user-images.githubusercontent.com/50949/59058994-b7670f00-8895-11e9-8319-5d1bdddc8e99.gif)
+![Pocketchip Artwork by Timtam](images/Pocket-Chip-By-TimTam.gif)
 
-#### We have some requirements for Apps 
+## Want to see an app on PocketCHIP?
 
-[Community App Guidelines](https://github.com/omgmog/launcher-community-apps/wiki/Community-Apps-Guidelines)
+We have some guidelines for apps that work well with PocketCHIP. You can find out more on the [Guidelines](Guidelines) page.
 
-#### A list of Apps/Games for PocketCHIP
+## A list of Apps/Games that work with PocketCHIP
 
-[Community Apps for the Pocket CHIP Launcher](https://github.com/omgmog/launcher-community-apps/wiki/Community-Apps-for-the-Pocket-CHIP-Launcher)
+We have been testing lots of apps and games, and making repeatable install processes for them. Find out more on the [Compatibility List](Compatibility-List) page.
 
-#### A list how well a App/Game run on PocketCHIP
-[Compatibility List](https://github.com/omgmog/launcher-community-apps/wiki/Compatibility-List)
+### Special Thanks
 
-
+- [NotTimTam](https://github.com/NotTimTam)
+- [Thore-Krug](https://github.com/Thore-Krug) 

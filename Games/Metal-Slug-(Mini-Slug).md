@@ -1,7 +1,7 @@
 These instructions are based on the sparse instructions found in the Mini Slug archive
 
-![](https://cdn.discordapp.com/attachments/585956055503208611/586846544234283010/2019-06-08-101711_480x272_scrot.png)
-![](https://cdn.discordapp.com/attachments/585956055503208611/586846536839856130/2019-06-08-101652_480x272_scrot.png)
+![](images/Games/2019-06-08-101711_480x272_scrot.png)
+![](images/Games/2019-06-08-101652_480x272_scrot.png)
 
 ## Install
 ```
