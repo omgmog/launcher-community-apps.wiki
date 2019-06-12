@@ -1,21 +1,17 @@
+## Key
+- ❗ = Doesnt Work 
+- ⚠ = Does work but not suitable for PocketCHIP
+- 🎉 = Works well 
+- 🦄 = Best Compatibility "Made for PocketCHIP™"
 
-:exclamation: = Doesnt Work 
+## Tools
+| Name | Description |❗|⚠|🎉|🦄|
+|---|---|:---:|:---:|:---:|:---:|
+| Sunvox | Small tool for making Music | | |✔️| |
+| PICO-8 | Fantasy Console for making tiny games with a version tailored just for PocketCHIP ||||✔️|
+| Vala-terminal| A Linux terminal! 😄 | | | |✔️|
 
-⚠ = Does work but not suitable for PocketCHIP
-
-🎉 = Works good 
-
-🦄 Best Compatibility "Made for PocketCHIP™"
-
-
-
-
-
-
-
-| Name     | Category | Small description           | :exclamation: | ⚠ |  🎉   |    🦄    |
-|----------|----------|-----------------------------|---------------|---|--------|-----------|
-| Sunvox   | Tools    | Small tool for making Music |               |   |  ✔️    |           |
-| Terminal | Tools    | The Linux terminal! 😄      |               |   |        |    ✔️     |
-| PICO-8   | Tools    | Fantasy Console for making tiny games with a version tailored just for PocketCHIP |||| ✔️ |
-| PrBoom | Games    | A distribution of FreeDoom which lets you play the original Doom game ||| ✔️ ||
+## Games
+| Name | Description |❗|⚠|🎉|🦄|
+|---|---|:---:|:---:|:---:|:---:|
+| [PrBoom](Doom-(PrBoom)) | A distribution of FreeDoom which lets you play the original Doom game | | |✔️| |
