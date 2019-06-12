@@ -6,13 +6,18 @@ PrBoom+ is a version of FreeDoom, a project aiming to create open content for th
 ## Install
 ```
 # Install PrBoom+
-sudo apt-get install prboom
+sudo apt-get install prboom doom-wad-shareware
+```
 
+## Key Configuration
 
-# Edit Key Configuration
-sudo nano /home/chip/.prboom-plus/prboom-plus.cfg
+```
+# Edit the prboom-plus.cfg 
+nano /home/chip/.prboom-plus/prboom-plus.cfg
 
-# Find the section called "Prboom-plus key bindings". There are tons of bindings here, but I only edited these:
+# Find the section called "Prboom-plus key bindings". 
+# There are tons of bindings here, but I only edited these:
+
 key_right                 0x3d
 key_left                  0x30
 key_up                    0xad
@@ -31,20 +36,6 @@ key_weapon6               0x79
 key_weapon7               0x75
 key_weapon8               0x69
 key_weapon9               0x6f
-
 ```
-![PocketCHIP with control layout overlay](https://github.com/Thore-Krug/Picture-Repo-for-Launcher-wiki/blob/master/chip.png?raw=true)
 
-After you've finished, you can run it by typing in `prboom`. 
-
-## Adding to the home screen
-
-
-
-
-
-Download the Doom Icon from ```https://raw.githubusercontent.com/omgmog/launcher-community-apps/master/icons/Doom.png ``` copy the Icon into  ```/chip/apps/Menu/icons/ ``` on your Pocketchip 
-
-
-Download the Doom Shell Script. from ```https://github.com/omgmog/launcher-community-apps/blob/master/05_Doom.sh ``` copy it into ```/chip/apps/Menu/ ``` on your Pocketchip 
-
+![PocketCHIP with control layout overlay](https://i.imgur.com/MhBv2iN.jpg)
