@@ -14,5 +14,5 @@ We have been testing lots of apps and games, and making repeatable install proce
 
 ### Special Thanks
 
-- [NotTimTam](https://github.com/NotTimTam)
+- [TimTam](https://github.com/NotTimTam)
 - [Thore-Krug](https://github.com/Thore-Krug) 
