@@ -19,3 +19,5 @@
 | Hydra Castle Labyrinth | [Install Guide](Hydra-Castle-Labyrinth) | | |✔️| |
 | Metal Slug (Mini Slug) | [Install Guide](Metal-Slug-(Mini-Slug)) | | |✔️| |
 | Rockbot 1 & 2 | [Install Guide](Rockbot-1-2) | | |✔️| |
+| Oregon Trail (DOSbox) | [Install Guide](Oregon-Trail-(DOSbox)) | | |✔️| |
+
